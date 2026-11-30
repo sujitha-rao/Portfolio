@@ -2,14 +2,14 @@
 
 > **Live site → [sujitha-rao.github.io/Portfolio](https://sujitha-rao.github.io/Portfolio)**
 
-A fully hand-crafted personal portfolio for a Senior Software Engineer & SAP BTP Solution Architect. Single-repo static site on GitHub Pages — no framework, no build step, just HTML, CSS, and JavaScript.
+A fully hand-crafted personal portfolio for a Senior Software Engineer building multi-agent and RAG applications, and MSCS Candidate at Georgia Tech. Single-repo static site on GitHub Pages — no framework, no build step, just HTML, CSS, and JavaScript.
 
 ---
 
 ## ✨ Features
 
 ### Design & Animation
-- **Particle canvas background** — floating skill nodes (Java, AWS, K8s, SAP BTP…), binary rain columns, animated circuit traces, drifting hexagons
+- **Particle canvas background** — floating skill nodes (Java, AWS, RAG, LangChain…), binary rain columns, animated circuit traces, drifting hexagons
 - **Custom teal cursor** — dot + ring follower; auto-hidden on touch devices
 - **Corporate SSR loading screen** — spinning rings + "SSR" initials, auto-dismisses on load
 - **Typewriter role cycling** in hero
@@ -24,11 +24,11 @@ A fully hand-crafted personal portfolio for a Senior Software Engineer & SAP BTP
 | # | Section | Highlights |
 |---|---------|------------|
 | Hero | Intro | Visitor post-it · typewriter roles · photo + achievement post-its |
-| 01 | About | Bio + 5 Credly-linked certifications |
-| 02 | Experience | Animated timeline — SAP Concur · SAP Labs · Unisys · Spectrum |
-| 03 | Skills | 6 colour-coded category cards, staggered pill animations |
-| 04 | Projects | 6 cards — live iframe (Boarding Pass Re-Imagined) + base64 screenshots |
-| 05 | Education | Georgia Tech (OMSCS) + MEC with logos |
+| 01 | About | Bio + certifications and awards |
+| 02 | Experience | Animated timeline — SAP Concur · SAP SuccessFactors · Unisys · Spectrum |
+| 03 | Skills | 8 colour-coded category cards, staggered pill animations |
+| 04 | Projects | 12 cards — AI projects first, live iframe (Boarding Pass) + base64 screenshots |
+| 05 | Education | Georgia Tech + MEC |
 | 06 | Resume | Inline PDF embed + download button |
 | 07 | Wall of Love | 4 real verbatim LinkedIn testimonials + visitor submission form (mailto) |
 | 08 | Connect | LinkedIn badge + "Get in Touch" CTA opens chat widget |

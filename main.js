@@ -41,7 +41,7 @@ setTimeout(hideLoader, 3500);
   const TEALLT  = '#ccfbf1';
 
   // ── 1. Floating data nodes (circles with labels) ──────────────
-  const NODE_LABELS = ['Java','AWS','K8s','SAP BTP','CI/CD','REST','OAuth','Spring','Kafka','Docker','Git','EKS'];
+  const NODE_LABELS = ['Java','AWS','K8s','RAG','LLM','Agents','Python','LangChain','CrewAI','Docker','CI/CD','SAP BTP'];
   let nodes = [];
   function initNodes() {
     nodes = Array.from({length: 14}, (_, i) => ({
@@ -83,7 +83,7 @@ setTimeout(hideLoader, 3500);
       x: Math.random() * W,
       y: -Math.random() * H,
       speed: .3 + Math.random() * .5,
-      chars: '01·×+SAP AWS Java K8s',
+      chars: '01·×+AI AWS Java RAG',
       alpha: .14 + Math.random() * .12,
     }));
   }
@@ -328,7 +328,7 @@ window.addEventListener('scroll', () => document.getElementById('nav').classList
 // ═══════════════════════════════════════════
 // TYPEWRITER
 // ═══════════════════════════════════════════
-const roles = ['Senior Software Engineer','SAP BTP Solution Architect','Cloud-Native Systems Builder','Java & Spring Boot Expert','DevOps Practitioner','Georgia Tech MS Student'];
+const roles = ['Senior Software Engineer','Cloud Software Engineer','Multi-Agent & RAG Builder','SAP BTP Solution Architect','Java & AWS Engineer','MSCS Candidate, Georgia Tech'];
 let ri=0, ci=0, del=false;
 const tel = document.getElementById('typed-text');
 function type() {
@@ -462,18 +462,20 @@ let emailSentThisSession = false;
 
 // ── Local Knowledge Base — answers from Sujitha's profile ──────
 const KB = {
+  'langchain|llamaindex|crewai|llm|agent|genai|gen ai':
+    "Sujitha builds multi-agent and RAG applications with LangChain, LlamaIndex, CrewAI, and Claude, with tracing and evaluation in LangSmith and Arize AX.",
   'experience|years|background|career|work':
-    "Sujitha has 9+ years of enterprise software engineering: SAP Concur (2022–2024), SAP SuccessFactors/SAP Labs (2020–2022), and Unisys (2015–2020). She's a certified SAP BTP Solution Architect based in Atlanta, GA.",
+    "Sujitha has 9+ years of enterprise software engineering: SAP Concur (2022–2024), SAP SuccessFactors (2020–2022), and Unisys (2015–2020), and now builds multi-agent and RAG applications. Based in Atlanta, GA.",
   'sap|btp|concur|successfactors|hcm|odata|s4|hana|cloud foundry':
-    "SAP is Sujitha's deep expertise — BTP, Concur, SuccessFactors HCM, S/4HANA, Cloud Foundry, Integration Suite, API Management, SAP Joule, and SAP Build. Certified SAP BTP Solution Architect (2026).",
+    "SAP is a core strength for Sujitha — BTP, AI Core, Joule, Integration Suite, S/4HANA, SuccessFactors, Cloud Foundry, Employee Central, and Concur. Certified SAP BTP Solution Architect (2026).",
   'java|spring|backend|microservice|api|rest':
-    "Java is Sujitha's primary language — Java 8+ with Spring Boot, JUnit, Mockito, REST/OData APIs, and microservices. 9+ years of enterprise Java development.",
+    "Sujitha works in Java and Spring Boot, with Python and Flask, REST/OData APIs, Swagger/OpenAPI, JUnit, and Mockito.",
   'aws|cloud|kubernetes|eks|kafka|docker|devops|ci|cd|pipeline':
-    "Sujitha built a 2M+ records/hour pipeline on AWS (EKS, Kafka, S3) at SAP Concur with 40% reliability improvement. Expert in Kubernetes, Docker, Helm, CI/CD, Terraform, and GitHub Actions.",
+    "At SAP Concur, Sujitha enabled ingestion of 2M+ records/hour on AWS with 40% better subscription reliability, and deployed microservices with Docker, Kubernetes, Helm, and GitHub Actions CI/CD.",
   'certification|certified|credly|ibm|pagerduty':
-    "4 certifications: SAP BTP Solution Architect (2026), PagerDuty DevOps (2026), IBM AI Developer (2025), Gen AI for Software Dev — DeepLearning.AI (2025). Verify at credly.com/users/sujitha-suresh-rao.",
+    "4 certifications: SAP BTP Solution Architect (2026), PagerDuty DevOps (2025), IBM AI Developer (2025), Gen AI for Software Dev — DeepLearning.AI (2025). Verify at credly.com/users/sujitha-suresh-rao.",
   'education|georgia tech|omscs|ms|masters|degree|gpa':
-    "Sujitha is pursuing her MS CS at Georgia Tech OMSCS (part-time, Jan 2026) — one of the world's top CS programs. B.Tech CSE with 3.9/4.0 GPA from Model Engineering College, India (2015).",
+    "Sujitha is an MSCS Candidate at Georgia Tech (part-time since Jan 2026, 4.0 GPA), with a B.Tech in CSE (3.9/4.0) from Govt. Model Engineering College, India (2015).",
   'hire|job|role|opportunity|position|open|recruit|available':
     "Sujitha is open to senior Software Engineering conversations — especially Java, cloud-native, SAP ecosystems, and DevOps. Based in Atlanta, GA, pursuing Georgia Tech MS part-time, and fully available for full-time roles. Reach her at sujitharao93@gmail.com.",
   'salary|compensation|rate|pay':
@@ -481,9 +483,9 @@ const KB = {
   'contact|email|reach|connect|linkedin':
     "Email: sujitharao93@gmail.com — LinkedIn: linkedin.com/in/sujitha-rao. I can also forward your message directly — just share your email! 📧",
   'project|pipeline|achievement|impact|result':
-    "Key achievements: (1) 2M+ records/hr AWS pipeline at SAP Concur (+40% reliability). (2) SuccessFactors HCM modules on SAP BTP. (3) SSL/X.509 validation at Unisys. (4) Hand Gesture Recognition (OpenCV/Python). (5) 35% defect reduction via automated testing.",
+    "Highlights: (1) LangChain multi-agent system with LlamaIndex RAG. (2) CrewAI LinkedIn content agent with human review. (3) Issue-to-PR coding agents on GitHub Actions. (4) Enron market manipulation detection. (5) Boarding pass prototypes in Figma.",
   'ai|machine learning|ml|artificial intelligence|gen ai':
-    "IBM Certified AI Developer (2025), Gen AI for Software Development from DeepLearning.AI (2025). Exploring ML & Cloud Computing in her Georgia Tech OMSCS program.",
+    "Sujitha builds multi-agent and RAG applications with LangChain, LlamaIndex, CrewAI, and Claude, with tracing and evaluation in LangSmith and Arize AX.",
   'location|atlanta|georgia|remote|relocation':
     "Sujitha is based in Atlanta, Georgia, USA. Open to both local and remote opportunities.",
   'hello|hi|hey|good morning|good afternoon':
