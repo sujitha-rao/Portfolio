@@ -27,7 +27,7 @@ A fully hand-crafted personal portfolio for a Senior Software Engineer building 
 | 01 | About | Bio + certifications and awards |
 | 02 | Experience | Animated timeline — SAP Concur · SAP SuccessFactors · Unisys · Spectrum |
 | 03 | Skills | 8 colour-coded category cards, staggered pill animations |
-| 04 | Projects | 12 cards — AI projects first, live iframe (Boarding Pass) + base64 screenshots |
+| 04 | Projects | 13 cards — AI projects first, live iframe (Boarding Pass) + base64 screenshots |
 | 05 | Education | Georgia Tech + MEC |
 | 06 | Resume | Inline PDF embed + download button |
 | 07 | Wall of Love | 4 real verbatim LinkedIn testimonials + visitor submission form (mailto) |

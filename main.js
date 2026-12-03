@@ -483,7 +483,7 @@ const KB = {
   'contact|email|reach|connect|linkedin':
     "Email: sujitharao93@gmail.com — LinkedIn: linkedin.com/in/sujitha-rao. I can also forward your message directly — just share your email! 📧",
   'project|pipeline|achievement|impact|result':
-    "Highlights: (1) LangChain multi-agent system with LlamaIndex RAG. (2) CrewAI LinkedIn content agent with human review. (3) Issue-to-PR coding agents on GitHub Actions. (4) Enron market manipulation detection. (5) Boarding pass prototypes in Figma.",
+    "Highlights: (1) LangChain multi-agent system with LlamaIndex RAG. (2) CrewAI LinkedIn content agent with human review. (3) Issue-to-PR coding agents on GitHub Actions. (4) Enron market manipulation detection. (5) Router and planning agents with evaluation on Claude. (6) Boarding pass prototypes in Figma.",
   'ai|machine learning|ml|artificial intelligence|gen ai':
     "Sujitha builds multi-agent and RAG applications with LangChain, LlamaIndex, CrewAI, and Claude, with tracing and evaluation in LangSmith and Arize AX.",
   'location|atlanta|georgia|remote|relocation':
