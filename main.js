@@ -1,3 +1,5 @@
+// Respect the OS "reduce motion" setting
+const REDUCED_MOTION = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 // ═══════════════════════════════════════════
 // EARLY LOADER DISMISSAL (inline-safe)
 // ═══════════════════════════════════════════
@@ -271,7 +273,7 @@ setTimeout(hideLoader, 3500);
     ctx.textAlign = 'left';
     ctx.textBaseline = 'alphabetic';
 
-    requestAnimationFrame(draw);
+    if (!REDUCED_MOTION) requestAnimationFrame(draw);
   }
   draw();
 })();
@@ -337,7 +339,7 @@ function type() {
   else { tel.textContent = w.slice(0, --ci); if (ci === 0) { del = false; ri = (ri + 1) % roles.length; } }
   setTimeout(type, del ? 40 : 78);
 }
-setTimeout(type, 2500);
+if (REDUCED_MOTION) { if (tel) tel.textContent = roles[0]; } else { setTimeout(type, 2500); }
 
 // ═══════════════════════════════════════════
 // INTERSECTION OBSERVER
@@ -371,6 +373,7 @@ setTimeout(() => {
 }, 4000);
 
 function animCount(el, target) {
+  if (REDUCED_MOTION) { el.textContent = target; return; }
   let v = 0; const step = Math.max(1, Math.ceil(target / 45));
   const t = setInterval(() => { v = Math.min(v + step, target); el.textContent = v; if (v >= target) clearInterval(t); }, 30);
 }
@@ -842,3 +845,16 @@ ${msg}`);
     }, 1200);
   });
 })();
+
+
+// ═══════════════════════════════════════════
+// KEYBOARD ACCESS — click-only elements (post-its, photo) become buttons
+// ═══════════════════════════════════════════
+document.querySelectorAll('[onclick]').forEach(el => {
+  if (['A', 'BUTTON', 'INPUT', 'TEXTAREA'].includes(el.tagName) || el.hasAttribute('tabindex')) return;
+  el.setAttribute('role', 'button');
+  el.setAttribute('tabindex', '0');
+  el.addEventListener('keydown', e => {
+    if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); el.click(); }
+  });
+});

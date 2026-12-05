@@ -1,0 +1,25 @@
+# Sujitha Suresh Rao
+
+> Senior Software Engineer in Atlanta, GA with nearly 9 years of experience building enterprise-scale, cloud-native software in Java and AWS (SAP Concur, SAP SuccessFactors, Unisys), now building multi-agent and RAG applications. SAP BTP Certified Solution Architect (2026). MSCS candidate at Georgia Tech (part-time, since January 2026). Open to new opportunities.
+
+## Pages
+- [Portfolio](https://sujitha-rao.github.io/Portfolio/): About, experience, skills, projects, education and contact
+- [Resume (PDF)](https://sujitha-rao.github.io/Portfolio/resume.pdf)
+
+## Profiles
+- [LinkedIn](https://www.linkedin.com/in/sujitha-rao/)
+- [GitHub](https://github.com/sujitha-rao)
+- [Credly](https://www.credly.com/users/sujitha-suresh-rao)
+- [LeetCode](https://leetcode.com/u/sujitharao93/)
+
+## Focus areas
+- Cloud and backend: Java, Spring Boot, Python, AWS, Docker, Kubernetes, CI/CD
+- Agentic AI: LangChain and LlamaIndex multi-agent and RAG systems, CrewAI, Claude, LangSmith and Arize Phoenix tracing and evaluation
+- Enterprise platforms: SAP BTP, Cloud Foundry, S/4HANA
+
+## Selected projects
+- [Agentic AI router and planning agents](https://github.com/sujitha-rao/Agentic-AI-Router-and-Planning-Agents): routing accuracy 70% to 80% (30 cases), SOP retrieval recall 54% to 76% (22 cases); adapted from a LinkedIn Learning course to Claude
+- [Issue-to-PR software factory](https://github.com/sujitha-rao/Boarding-Pass-ReImagined/pull/13): GitHub Actions with Claude Code and Gemini CLI agents in Upstash Box sandboxes
+- [Enron market manipulation detection](https://github.com/sujitha-rao/Enron-market-manipulation): 15-stage NLP pipeline narrowing 843,222 emails to 6 candidates (team project)
+- [RAG evaluation](https://github.com/sujitha-rao/RAG-Eval)
+- [Boarding pass prototypes in Figma](https://github.com/sujitha-rao/Boarding-Pass-ReImagined)
